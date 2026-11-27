@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:12,000
+Your Telegram channels — at a glance, on your glasses.
+你关注的 Telegram 频道，一眼看完，不用掏手机。
+
+2
+00:00:12,000 --> 00:00:38,000
+Live posts from public channels. No login, no phone number.
+公开频道的实时帖子，不用登录，不用手机号。
+
+3
+00:00:38,000 --> 00:01:06,000
+One tap replies. With your own bot token, it sends for real.
+点一下就回复。接上你自己的 bot，就能真的发出去。
+
+4
+00:01:06,000 --> 00:01:31,000
+Voice reply records from the glasses mic. Transcription plugs into any Whisper endpoint.
+语音回复用眼镜麦克风录音，转文字接任何 Whisper 接口。
+
+5
+00:01:31,000 --> 00:01:42,000
+Back to the post — one tap saves it for later.
+回到帖子，点一下就能收藏。
+
+6
+00:01:42,000 --> 00:02:06,000
+Save the good ones. A tiny backend does the Telegram work — the glasses just show it.
+好的帖子先收藏。一个小后端负责 Telegram，眼镜只负责显示。
+
+7
+00:02:06,000 --> 00:02:16,000
+TG Glance — Telegram, at a glance. Built for Even G2.
+TG Glance —— Telegram，一眼看完。为 Even G2 而做。

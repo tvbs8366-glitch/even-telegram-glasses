@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1152
+PlayResY: 756
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK SC,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0,2,20,20,14,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:12.00,Default,,0,0,0,,Your Telegram channels — at a glance, on your glasses.\N你关注的 Telegram 频道，一眼看完，不用掏手机。
+Dialogue: 0,0:00:12.00,0:00:38.00,Default,,0,0,0,,Live posts from public channels. No login, no phone number.\N公开频道的实时帖子，不用登录，不用手机号。
+Dialogue: 0,0:00:38.00,0:01:06.00,Default,,0,0,0,,One tap replies. With your own bot token, it sends for real.\N点一下就回复。接上你自己的 bot，就能真的发出去。
+Dialogue: 0,0:01:06.00,0:01:31.00,Default,,0,0,0,,Voice reply records from the glasses mic — any Whisper endpoint transcribes.\N语音回复用眼镜麦克风录音，转文字接任何 Whisper 接口。
+Dialogue: 0,0:01:31.00,0:01:42.00,Default,,0,0,0,,Back to the post — one tap saves it for later.\N回到帖子，点一下就能收藏。
+Dialogue: 0,0:01:42.00,0:02:06.00,Default,,0,0,0,,Save the good ones. A tiny backend does the Telegram work.\N好的帖子先收藏。一个小后端负责 Telegram，眼镜只负责显示。
+Dialogue: 0,0:02:06.00,0:02:16.00,Default,,0,0,0,,TG Glance — Telegram, at a glance. Built for Even G2.\NTG Glance —— Telegram，一眼看完。为 Even G2 而做。
